@@ -71,7 +71,7 @@ export default async function Landing() {
           </div>
         </section>
       </main>
-      <footer className="site">© {new Date().getFullYear()} AgencyCash. AgencyCash records and reminds; it does not process payments or send e-mail on your behalf.</footer>
+      <footer className="site">© AgencyCash. AgencyCash records and reminds; it does not process payments or send e-mail on your behalf.</footer>
     </>
   );
 }

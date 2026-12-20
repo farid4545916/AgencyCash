@@ -9,7 +9,11 @@
   "d1_databases": [
     {
       "binding": "DB",
+<<<<<<< HEAD
       "database_name": "agencycash-db",
+=======
+      "database_name": "agencycash",
+>>>>>>> origin/main
       "database_id": "8a1a11c9-8fa1-45ee-9409-0acca5122e2a",
       "migrations_dir": "migrations"
     }

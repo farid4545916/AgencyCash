@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agencycash",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-04-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "agencycash" }],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "agencycash",
+      // PLACEHOLDER pour le développement local. Avant tout déploiement :
+      // `npx wrangler d1 create agencycash` puis coller l'id réel ici.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "development",
+    "ENABLE_DEV_OUTBOX": "true",
+    "ALLOW_TEST_PLAN_SWITCH": "true"
+  },
+  "observability": { "enabled": true }
+}

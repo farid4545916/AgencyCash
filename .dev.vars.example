@@ -1,0 +1,3 @@
+# Copier vers .dev.vars (ignoré par git). Ne jamais committer de vrais secrets.
+BETTER_AUTH_SECRET=remplacer-par-une-valeur-aleatoire-de-32-octets-minimum
+BETTER_AUTH_URL=http://localhost:8787

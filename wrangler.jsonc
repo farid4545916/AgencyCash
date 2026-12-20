@@ -10,16 +10,14 @@
     {
       "binding": "DB",
       "database_name": "agencycash",
-       PLACEHOLDER pour le développement local. Avant tout déploiement :
-       `npx wrangler d1 create agencycash` puis coller l'id réel ici.
       "database_id": "8a1a11c9-8fa1-45ee-9409-0acca5122e2a",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
-    "APP_ENV": "development",
-    "ENABLE_DEV_OUTBOX": "true",
-    "ALLOW_TEST_PLAN_SWITCH": "true"
+    "APP_ENV": "production",
+    "ENABLE_DEV_OUTBOX": "false",
+    "ALLOW_TEST_PLAN_SWITCH": "false"
   },
   "observability": { "enabled": true }
 }
